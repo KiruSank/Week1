@@ -1,5 +1,4 @@
-function isOddOrEven (num)
-{
+function isOddOrEven (num){
 
 if (num%2==0) {
 
