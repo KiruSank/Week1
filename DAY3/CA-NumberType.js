@@ -13,10 +13,10 @@ console.log("it is negative")
 
 }
 
-else if (num=0) 
+else if (num===0) 
 {
 
-console.log("it is neutral ")
+console.log("It is zero ")
 }
 
 }
