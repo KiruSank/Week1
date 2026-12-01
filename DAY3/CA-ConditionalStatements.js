@@ -9,9 +9,13 @@ else if(Browser==="Edge")
 {
     console.log("Launch in Edge")
 }
-else
+else if (Browser==="Safari")
 {
-    console.log("Launch in Safari")
+console.log("Launch in Safari")
+}
+else 
+{
+    console.log("Unknown browser : "+browser);
 }
 }
 
